@@ -6,7 +6,6 @@ using namespace std;
 
 // Fast-paced version fixed values
 const int DAILY_HUNGER_INCREASE = 15;
-const int DAILY_THIRST_INCREASE = 15;
 const int RESOURCE_CONSUMPTION_REDUCTION = 10; // Reduction in hunger/thirst after consuming resources
 const int STATUS_DAMAGE_THRESHOLD = 100;       // Threshold for hunger/thirst causing damage
 const int STATUS_DAMAGE_AMOUNT = 15;           // Base health damage when hunger/thirst exceeds threshold
