@@ -72,9 +72,8 @@ Saving is manual and available from the shelter menu at the start of a day. The 
 
 ## Team
 
-Shelter Seconds is a six-person group project for HKU COMP2113.
+Shelter Seconds is a five-person group project for HKU COMP2113.
 
-- Chen Yilin
 - Eugenia Wang
 - Gu Xiangyi
 - Li Zhuofei Felix
