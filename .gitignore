@@ -41,5 +41,8 @@ shelter_seconds
 # debug information files
 *.dwo
 
-# Text save files
-*.txt
+# Game save slots
+/save_[1-5].txt
+
+# macOS Finder metadata
+.DS_Store
