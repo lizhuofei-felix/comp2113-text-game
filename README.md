@@ -72,12 +72,10 @@ Saving is manual and available from the shelter menu at the start of a day. The 
 
 ## Team
 
-Shelter Seconds is a six-person group project for HKU COMP2113. Git records contributions under these author names, including aliases.
+Shelter Seconds is a six-person group project for HKU COMP2113.
 
 - Chen Yilin
 - Eugenia Wang
-- Felix
-- Felix-Li-0306
 - Gu Xiangyi
 - Li Zhuofei Felix
 - lisasa10
