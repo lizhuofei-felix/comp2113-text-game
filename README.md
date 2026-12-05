@@ -2,12 +2,18 @@
 
 Demo: https://drive.google.com/file/d/1eEQ0hlKQH1g_NqAJ0Q2wi6Lo4T0Smea3/view?usp=sharing
 
-## Team Members
-- Li Zhuofei (Felix-Li-0306): 3036481468
-- Gu Xiangyi (2529602): 3036481248
-- Wang Yujin (Eugenia-wyj): 3036481999
-- Chen Yilin (lisasa10): 3036482929
-- Zhao Yiwei (Meditator Wayne): 3036483090
+## Team
+
+Shelter Seconds is a six-person group project for HKU COMP2113. Git records contributions under these author names, including aliases.
+
+- Chen Yilin
+- Eugenia Wang
+- Felix
+- Felix-Li-0306
+- Gu Xiangyi
+- Li Zhuofei Felix
+- lisasa10
+- Meditator Wayne
 
 ## Application Description
 Shelter Seconds is a text-based post-apocalyptic survival game that runs in the Linux terminal. The player controls three survivors - You, Emma, and Noah - through two connected phases: an opening timed scavenging stage and a day-by-day shelter survival loop. The goal is to keep at least one survivor alive until the target day for the selected difficulty is reached.
